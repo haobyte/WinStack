@@ -1,3 +1,7 @@
+/* WinStack modification by Hao, recorded 2014-02-27.
+ * Adjusted driver header includes.
+ * Archive notice added 2026-12-29. See THIRD_PARTY_NOTICES.md.
+ */
 #include <limits.h>
 //#include <ndis.h>
 #include <ntifs.h>

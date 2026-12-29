@@ -1,3 +1,7 @@
+/* WinStack modification by Hao, recorded 2014-02-27.
+ * Added an IP header include.
+ * Archive notice added 2026-12-29. See THIRD_PARTY_NOTICES.md.
+ */
 /**
  * @file
  * Sequential API Main thread module

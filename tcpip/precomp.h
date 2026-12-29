@@ -1,3 +1,7 @@
+/* WinStack modification by Hao, recorded 2014-02-27.
+ * Assembled the driver include list for the XP build.
+ * Archive notice added 2026-12-29. See THIRD_PARTY_NOTICES.md.
+ */
 #include "ndis.h"
 #include "ntddk.h"
 #include "tdistat.h"

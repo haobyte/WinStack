@@ -1,3 +1,7 @@
+/* WinStack modification by Hao, recorded 2014-02-27.
+ * Adjusted the NDIS buffer calls.
+ * Archive notice added 2026-12-29. See THIRD_PARTY_NOTICES.md.
+ */
 /*
  * COPYRIGHT:   See COPYING in the top level directory
  * PROJECT:     ReactOS TCP/IP protocol driver
